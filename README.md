@@ -37,8 +37,9 @@ short clips waste quota. I can consider displaying the recorded time then.
 ## Maybe features in V2
 - Second AI call to understand text context and clean up text
 - Mac/Linux support, other languages, offline mode
+- Icon pop up to indicate recording 
 
-## Milestones
+## Milestones (V1)
 - **M1: Groq connected.** Send a sample audio file, get text back in the terminal. **Done.**
 - **M2: Microphone recording.** Record from the mic and save a short clip. **Done.**
 - **M3: Transcribe my own voice.** Record, then transcribe, then print. **Done.**
@@ -52,7 +53,6 @@ short clips waste quota. I can consider displaying the recorded time then.
   their logged time in a wrapped, scrollable list.
   **Done.**
 - **M8: Key setting.** User can change the hold-to-record key. **Done.**
-
 
 ## Notes 
 - Hold the configured hotkey (right Shift by default) to record from the default

@@ -1,42 +1,42 @@
 [
   {
-    "text": "The timing is locked down.",
-    "timestamp": "2026-11-09T23:07:18"
+    "text": "Oh, you mean that the feature to new chat is for like when I think of a new feature? Because I was thinking that all the features are already included in the initial build. I didn't know you meant that when I want to create a new feature, then like I can use a new chat. I didn't know that's the case scenario you're talking about.",
+    "timestamp": "2026-11-15T01:26:51"
   },
   {
-    "text": "Lock the timing down.",
-    "timestamp": "2026-11-09T23:07:09"
+    "text": "AI repa is basically applied AI.",
+    "timestamp": "2026-11-15T00:07:45"
   },
   {
-    "text": "Okay testing, our project time left today is 7 hours and 9 minutes. Let's record for roughly 2 minutes and let's see it go down to 7 hours and 27 minutes. Then as for our latest transcriptions, if you show me the timing that is locked on the left, and then if you show me the amount of words that I spoke today, I don't really let this enter things but I think it is made with tinker, so I don't know how much of the design we can change but whatever it works. then I guess I also need a desktop shortcut that I can pin to my taskbar. If I need a second API call, it will probably be the latency log.",
-    "timestamp": "2026-11-09T23:06:35"
+    "text": "By the way, anti-gravity is specifically for the coding agents, right? Where does the planning take place in the Google AI Pro plan?",
+    "timestamp": "2026-11-15T00:04:47"
   },
   {
-    "text": "Test test test, trying out my dictation tool and it takes really fast.",
-    "timestamp": "2026-11-09T23:05:35"
+    "text": "And if I do end up choosing AI Google Pro, then that means that I'll be doing both my planning with the Better Frontier model. I think it was Hydrogen model. I'll be doing the planning with that. And then when we switch to anti-gravity to make use of the agents, then they will do the execution with more base models that require less usage. Also, the Google AI Pro plan has a lot of usage limits and a lot more than Claude.",
+    "timestamp": "2026-11-15T00:04:24"
   },
   {
-    "text": "Thank you.",
-    "timestamp": "2026-11-09T22:46:51"
+    "text": "Also, you mentioned that the AI Google Pro has student discount. Can you check what that is for me under Singapore?",
+    "timestamp": "2026-11-15T00:02:57"
   },
   {
-    "text": "Thank you.",
-    "timestamp": "2026-11-09T22:46:07"
+    "text": "So for the parallel agent thing, you are suggesting that we should only use one agent to like do the base code where like the names are fixed and then we can use two agents to work on separate files.",
+    "timestamp": "2026-11-15T00:01:21"
   },
   {
-    "text": "Thank you.",
-    "timestamp": "2026-11-09T22:45:52"
+    "text": "The catch you mentioned for parallel agents where they can use if like the front end and the back end are connected right and then they're using different names. That's a huge, like that's a really bad thing. So I do not want to multiply the review work so time is not a problem if it just wants to load and do its own thing while I do my reading that's great. so I don't think I'll be using this parallel agent for now",
+    "timestamp": "2026-11-15T00:00:31"
   },
   {
-    "text": "Thank you.",
-    "timestamp": "2026-11-09T22:45:41"
+    "text": "I still don't understand why I would open up another chat to talk to Claude about Feature 2 or a new phase. The first chat where Claude writes the blueprint for me, like what does the constitution spec and plan and task markdown actually contain? Do they not contain the entire projects along with all of their features?",
+    "timestamp": "2026-11-14T23:57:15"
   },
   {
-    "text": "Thank you.",
-    "timestamp": "2026-11-09T22:44:37"
+    "text": "Also, I don't know if your audit prompt is actually something that tech veterans are doing, so can you research first? And also when I do do the audit, is it better to do it in CLAWD or a fresh anti-gravity agent session? Anyway, probably clock because if I'm only going to be using clock for planning then I want to also use it for the auditing.",
+    "timestamp": "2026-11-14T23:54:33"
   },
   {
-    "text": "Okay, testing, I have project time left today 7 hours and 9 minutes. Let's record for roughly 2 minutes and let's see it go down to 7 hours 57 minutes. And then as for my latest transcriptions, it should show me the timing that is locked on the left. And then, yeah, it should show me the amount of words that I spoke today. yeah anyway I don't really like this enter things but I think it is made with tinker so I don't know how much of the design we can change but whatever it works then I guess I would also need um like a like a desktop shortcut that I can pin to my taskbar so I can turn on the application tool at all times. I think this is for Windows working on Windows right now only i don know if it will work on linux or mac oh and then as for using a second ai or like a separate ai for clean up oh also i noticed the seconds are in um after 60 seconds it just shows by like more seconds but maybe i should put it in like one minute and then seconds i think that makes more sense so yeah um i'll change it to seconds to minute to a minute okay so anytime now so it'd be 120 seconds also i think the second api call it would probably make the latency a lot longer because right now it's right after i speak then the words appear immediately which is great yeah",
-    "timestamp": "2026-11-09T20:14:04"
+    "text": "So the parallel agents are responsible for one we will do back-end and then another one we will do front-end. So they have this in Google anti-gravity. So the pros of this is just that things are completed faster.",
+    "timestamp": "2026-11-14T23:53:08"
   }
 ]
